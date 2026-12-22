@@ -1,5 +1,12 @@
 # Elon FC – Tiếng Anh 2
 
+Repo gồm 2 app:
+
+- `index.html`: **Elon FC**, Unit 7–8, chủ đề Bồ Đào Nha.
+- `barca/index.html`: **Elon Blaugrana**, cả Unit 1–8 thành một mùa giải 8 vòng, chủ đề xanh – đỏ đô. Có xu, phòng thay đồ, album thẻ từ vựng, thử thách mỗi ngày và trận Siêu Cúp.
+
+## Elon FC (Unit 7–8)
+
 Mini app luyện tiếng Anh lớp 2 (bộ sách Global Success) theo chủ đề bóng đá.
 
 - **Level 1 – Unit 7 *In the kitchen*:** juice, jelly, jam · *Pass me the jam, please. / Here you are.*
